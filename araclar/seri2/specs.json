@@ -68,7 +68,7 @@
     "texts": [{"t0": 1.6, "t1": 4.2, "text": "Omuzdan|*parmak ucuna*", "pos": "top"}],
     "vo": [[0.3, "Kolun omuzdan parmak ucuna kadar tamamen uzansın."]]},
    {"clip": 11, "start": 13.5, "end": 16.0,
-    "vo": [[0.2, "Önce parmak uçları girer, sonra bilek, sonra dirsek."]]},
+    "vo": [[0.2, "Önce parmak uçları girer."]]},
    {"clip": 11, "start": 62.0, "end": 65.5, "speed": 0.7,
     "texts": [{"t0": 0.3, "t1": 4.8, "text": "Uzan ve|*1 saniye kay*", "pos": "top"}],
     "vo": [[0.3, "Uzandıktan sonra bir saniye kay. Acele etme."]]},
@@ -80,7 +80,7 @@
       {"type": "tag", "p": [560, 1360], "text": "BASTIRMA", "color": "red", "at": 1.4}],
     "vo": [[0.3, "Elin ileri baksın, suyu aşağı bastırma."]]},
    {"clip": 12, "start": 13.0, "end": 16.5, "zoom": 1.05,
-    "vo": [[0.3, "Uzun kulaç, daha az kulaçla daha çok yol demek."]]}
+    "vo": [[0.3, "Uzun kulaç, daha çok yol."]]}
   ]},
 
  {"name": "03_suyu_yakala",
@@ -102,14 +102,14 @@
       {"type": "dot", "p": [290, 1480], "color": "yellow", "at": 1.5},
       {"type": "tag", "p": [300, 1580], "text": "EL", "color": "yellow", "at": 1.5}],
     "texts": [{"t0": 1.8, "t1": 4.6, "text": "Parmaklar aşağı döner|*önkol suyu tutar*", "pos": "top"}],
-    "vo": [[0.3, "Parmaklar aşağı döner, dirsek elden yüksek kalır. Suyu önkolunla tutarsın."]]},
+    "vo": [[0.3, "Parmaklar aşağı, dirsek elden yüksek. Suyu önkolunla tut."]]},
    {"clip": 11, "start": 17.5, "end": 20.5,
     "vo": [[0.2, "Sonra suyu arkaya, kalçana doğru çek."]]},
    {"clip": 11, "start": 57.0, "end": 60.0, "speed": 0.6, "label": "ÇEK VE İT", "label_style": "Label",
     "vo": [[0.3, "Elini kalçana kadar it. Kulacı yarıda bırakma."]]},
    {"clip": 13, "start": 16.0, "end": 19.5, "zoom": 1.35, "cx": 0.55, "cy": 0.55,
     "texts": [{"t0": 0.3, "t1": 3.3, "text": "İyi yakalama =|*daha az kulaç*", "pos": "top"}],
-    "vo": [[0.3, "İyi yakalama, daha az kulaçla daha çok yol demek."]]}
+    "vo": [[0.3, "İyi yakalama, daha az kulaç demek."]]}
   ]},
 
  {"name": "04_ayak_vurusu_kalcadan",
@@ -127,7 +127,7 @@
       {"type": "dot", "p": [380, 940], "color": "cyan", "at": 1.2},
       {"type": "tag", "p": [380, 1190], "text": "HAREKET KALÇADAN", "color": "cyan", "at": 1.2}],
     "texts": [{"t0": 1.6, "t1": 4.2, "text": "Ayaklar *vücudun*|*hizasına yakın*", "pos": "top"}],
-    "vo": [[0.3, "Ayaklar vücudun hizasından çok fazla çıkmasın. Büyük vuruş fren yapar."]]},
+    "vo": [[0.3, "Ayaklar vücudun hizasında kalsın. Büyük vuruş fren yapar."]]},
    {"clip": 11, "start": 36.0, "end": 38.2,
     "vo": [[0.2, "Hareket kalçadan başlar."]]},
    {"clip": 11, "t": 38.2, "dur": 4.2,
@@ -141,7 +141,7 @@
     "vo": [[0.3, "Diz hafif bükülür, ayak bileği gevşek kalır. Tıpkı bir kamçı gibi."]]},
    {"clip": 9, "start": 12.2, "end": 15.4, "zoom": 1.2, "cy": 0.6,
     "texts": [{"t0": 0.3, "t1": 3.1, "text": "Küçük • hızlı •|*sürekli*", "pos": "top"}],
-    "vo": [[0.3, "Küçük, hızlı ve sürekli. Böylece vücut yüzeyde kalır."]]}
+    "vo": [[0.3, "Küçük, hızlı ve sürekli."]]}
   ]},
 
  {"name": "05_tam_kulac_4_adim",
