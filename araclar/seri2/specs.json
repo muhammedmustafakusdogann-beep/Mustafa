@@ -1,167 +1,1065 @@
 [
- {"name": "01_vucut_cizgisi",
-  "hook": ["BACAKLARIN", "NEDEN", "BATIYOR?"], "hook_dur": 2.8,
+ {
+  "name": "01_kurbagada_suzul",
+  "hook": [
+   "KURBAĞADA",
+   "HIZ NEREDEN",
+   "GELİR?"
+  ],
+  "hook_dur": 2.8,
   "cta": "TAKİP ET • 2. BÖLÜM GELİYOR",
-  "cover": {"clip": 13, "t": 11.0, "zoom": 1.35, "cx": 0.55, "cy": 0.55,
-            "lines": [["BACAKLARIN", "w"], ["NEDEN", "w"], ["BATIYOR?", "y"]]},
+  "cover": {
+   "clip": 13,
+   "zoom": 1.35,
+   "cx": 0.55,
+   "cy": 0.55,
+   "t": 11.0,
+   "lines": [
+    [
+     "KURBAĞADA",
+     "w"
+    ],
+    [
+     "SÜZÜLMEYİ",
+     "w"
+    ],
+    [
+     "ATLAMA",
+     "y"
+    ]
+   ]
+  },
   "segments": [
-   {"clip": 13, "start": 2.5, "end": 8.0, "zoom": 1.35, "cx": 0.55, "cy": 0.55,
-    "vo": [[0.2, "Bacakların neden batıyor?"], [3.0, "Cevap bu çizgide."]]},
-   {"clip": 13, "start": 8.0, "end": 11.0, "zoom": 1.35, "cx": 0.55, "cy": 0.55,
-    "vo": [[0.3, "Önce doğru pozisyona bakalım."]]},
-   {"clip": 13, "t": 11.0, "dur": 4.2, "zoom": 1.35, "cx": 0.55, "cy": 0.55,
-    "label": "DÜZ ÇİZGİ", "label_style": "Good",
+   {
+    "clip": 13,
+    "zoom": 1.35,
+    "cx": 0.55,
+    "cy": 0.55,
+    "start": 2.5,
+    "end": 8.0,
+    "vo": [
+     [
+      0.2,
+      "Kurbağalamada hız nereden gelir?"
+     ],
+     [
+      3.0,
+      "Cevap bu anda."
+     ]
+    ]
+   },
+   {
+    "clip": 13,
+    "zoom": 1.35,
+    "cx": 0.55,
+    "cy": 0.55,
+    "start": 8.0,
+    "end": 11.0,
+    "vo": [
+     [
+      0.3,
+      "Ayaklarla it ve uzan."
+     ]
+    ]
+   },
+   {
+    "clip": 13,
+    "zoom": 1.35,
+    "cx": 0.55,
+    "cy": 0.55,
+    "t": 11.0,
+    "dur": 4.2,
+    "label": "SÜZÜL",
+    "label_style": "Good",
     "draw": [
-      {"type": "line", "p": [40, 1282, 975, 1150], "color": "green", "w": 12, "at": 0.4, "anim": 0.5},
-      {"type": "dot", "p": [744, 1132], "color": "yellow", "at": 1.0},
-      {"type": "tag", "p": [744, 1040], "text": "BAŞ", "color": "yellow", "at": 1.0},
-      {"type": "dot", "p": [470, 1216], "color": "yellow", "at": 1.25},
-      {"type": "tag", "p": [470, 1320], "text": "KALÇA", "color": "yellow", "at": 1.25},
-      {"type": "dot", "p": [60, 1278], "color": "yellow", "at": 1.5},
-      {"type": "tag", "p": [130, 1370], "text": "AYAK", "color": "yellow", "at": 1.5}],
-    "texts": [{"t0": 1.8, "t1": 4.2, "text": "Baş, kalça, ayak|*aynı çizgide*", "pos": "top"}],
-    "vo": [[0.3, "Doğru pozisyon: baş, kalça ve ayaklar aynı çizgide."]]},
-   {"clip": 13, "start": 11.0, "end": 15.0, "zoom": 1.35, "cx": 0.55, "cy": 0.55,
-    "vo": [[0.4, "Şimdi dizlere dikkat et."]]},
-   {"clip": 13, "t": 15.0, "dur": 4.4, "zoom": 1.35, "cx": 0.55, "cy": 0.55,
-    "label": "DİZ ÇOK BÜKÜLÜRSE", "label_style": "Bad",
+     {
+      "type": "line",
+      "p": [
+       40,
+       1282,
+       975,
+       1150
+      ],
+      "color": "green",
+      "w": 12,
+      "at": 0.4,
+      "anim": 0.5
+     },
+     {
+      "type": "dot",
+      "p": [
+       744,
+       1132
+      ],
+      "color": "yellow",
+      "at": 1.0
+     },
+     {
+      "type": "tag",
+      "p": [
+       744,
+       1040
+      ],
+      "text": "BAŞ",
+      "color": "yellow",
+      "at": 1.0
+     },
+     {
+      "type": "dot",
+      "p": [
+       470,
+       1216
+      ],
+      "color": "yellow",
+      "at": 1.25
+     },
+     {
+      "type": "tag",
+      "p": [
+       470,
+       1320
+      ],
+      "text": "KALÇA",
+      "color": "yellow",
+      "at": 1.25
+     },
+     {
+      "type": "dot",
+      "p": [
+       60,
+       1278
+      ],
+      "color": "yellow",
+      "at": 1.5
+     },
+     {
+      "type": "tag",
+      "p": [
+       130,
+       1370
+      ],
+      "text": "AYAK",
+      "color": "yellow",
+      "at": 1.5
+     }
+    ],
+    "texts": [
+     {
+      "t0": 1.8,
+      "t1": 4.2,
+      "text": "Kollar önde|*vücut düz çizgi*",
+      "pos": "top"
+     }
+    ],
+    "vo": [
+     [
+      0.3,
+      "Kollar önde, vücut dümdüz. Bir saniye süzül."
+     ]
+    ]
+   },
+   {
+    "clip": 13,
+    "zoom": 1.35,
+    "cx": 0.55,
+    "cy": 0.55,
+    "start": 11.0,
+    "end": 15.0,
+    "vo": [
+     [
+      0.4,
+      "Şimdi ayaklara bak."
+     ]
+    ]
+   },
+   {
+    "clip": 13,
+    "zoom": 1.35,
+    "cx": 0.55,
+    "cy": 0.55,
+    "t": 15.0,
+    "dur": 4.6,
+    "label": "TOPUKLAR KALÇAYA",
+    "label_style": "Good",
     "draw": [
-      {"type": "line", "p": [980, 1080, 160, 1160], "color": "green", "w": 9, "dash": true, "at": 0.4, "anim": 0.5},
-      {"type": "tag", "p": [330, 1060], "text": "OLMASI GEREKEN", "color": "green", "at": 0.6},
-      {"type": "line", "p": [580, 1140, 490, 1340], "color": "red", "w": 12, "at": 1.1, "anim": 0.3},
-      {"type": "line", "p": [490, 1340, 320, 1260], "color": "red", "w": 12, "at": 1.4, "anim": 0.3},
-      {"type": "dot", "p": [490, 1340], "color": "red", "at": 1.7},
-      {"type": "tag", "p": [520, 1440], "text": "BACAK DÜŞER", "color": "red", "at": 1.7}],
-    "texts": [{"t0": 2.0, "t1": 4.4, "text": "Kalça batar|*su seni frenler*", "pos": "top"}],
-    "vo": [[0.3, "Dizler fazla bükülünce bacaklar düşer, su seni frenler."]]},
-   {"clip": 12, "start": 10.8, "end": 12.5, "zoom": 1.05,
-    "vo": [[0.2, "Gözlerin aşağı baksın."]]},
-   {"clip": 12, "t": 12.5, "dur": 3.2, "zoom": 1.05,
-    "label": "GÖZLER AŞAĞI", "label_style": "Label",
-    "draw": [
-      {"type": "ring", "p": [215, 950], "r": 110, "color": "yellow", "at": 0.35},
-      {"type": "arrow", "p": [190, 1070, 190, 1290], "color": "yellow", "w": 12, "at": 0.8, "anim": 0.35},
-      {"type": "tag", "p": [480, 840], "text": "ENSE UZUN", "color": "yellow", "at": 1.2}],
-    "vo": [[0.3, "Başın nötr, ensen uzun."]]},
-   {"clip": 13, "start": 16.0, "end": 19.5, "zoom": 1.35, "cx": 0.55, "cy": 0.55,
-    "texts": [{"t0": 0.2, "t1": 3.4, "text": "Baş aşağı =|*kalça yukarı*", "pos": "top"}],
-    "vo": [[0.3, "Baş aşağı, kalça yukarı. Kaydet ve dene."]]}
-  ]},
-
- {"name": "02_tam_uzan",
-  "hook": ["KOLUNU", "YARIM MI", "UZATIYORSUN?"], "hook_dur": 2.6,
+     {
+      "type": "line",
+      "p": [
+       580,
+       1140,
+       490,
+       1340
+      ],
+      "color": "cyan",
+      "w": 12,
+      "at": 0.4,
+      "anim": 0.3
+     },
+     {
+      "type": "line",
+      "p": [
+       490,
+       1340,
+       320,
+       1260
+      ],
+      "color": "cyan",
+      "w": 12,
+      "at": 0.7,
+      "anim": 0.3
+     },
+     {
+      "type": "dot",
+      "p": [
+       490,
+       1340
+      ],
+      "color": "yellow",
+      "at": 1.0
+     },
+     {
+      "type": "tag",
+      "p": [
+       540,
+       1440
+      ],
+      "text": "DİZ",
+      "color": "yellow",
+      "at": 1.0
+     },
+     {
+      "type": "dot",
+      "p": [
+       320,
+       1260
+      ],
+      "color": "yellow",
+      "at": 1.25
+     },
+     {
+      "type": "tag",
+      "p": [
+       300,
+       1370
+      ],
+      "text": "TOPUK",
+      "color": "yellow",
+      "at": 1.25
+     },
+     {
+      "type": "arrow",
+      "p": [
+       290,
+       1200,
+       60,
+       1200
+      ],
+      "color": "green",
+      "w": 12,
+      "at": 2.2,
+      "anim": 0.35
+     },
+     {
+      "type": "tag",
+      "p": [
+       175,
+       1110
+      ],
+      "text": "GERİ İT",
+      "color": "green",
+      "at": 2.4
+     }
+    ],
+    "texts": [
+     {
+      "t0": 1.5,
+      "t1": 4.6,
+      "text": "Topuklar kalçaya|*ayaklar dışa döner*",
+      "pos": "top"
+     }
+    ],
+    "vo": [
+     [
+      0.3,
+      "Topuklar kalçaya gelir, ayaklar dışa döner ve suyu geriye iter."
+     ]
+    ]
+   },
+   {
+    "clip": 13,
+    "zoom": 1.35,
+    "cx": 0.55,
+    "cy": 0.55,
+    "start": 15.0,
+    "end": 19.5,
+    "texts": [
+     {
+      "t0": 0.6,
+      "t1": 4.3,
+      "text": "Çek • nefes • vur|*SÜZÜL*",
+      "pos": "top"
+     }
+    ],
+    "vo": [
+     [
+      0.6,
+      "Çek, nefes al, vur, süzül."
+     ],
+     [
+      2.9,
+      "Kaydet ve dene."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "02_tam_uzan",
+  "hook": [
+   "KOLUNU",
+   "YARIM MI",
+   "UZATIYORSUN?"
+  ],
+  "hook_dur": 2.6,
   "cta": "TAKİP ET • 3. BÖLÜM GELİYOR",
-  "cover": {"clip": 11, "t": 13.5, "lines": [["KOLUNU", "w"], ["TAM", "w"], ["UZAT", "y"]]},
+  "cover": {
+   "clip": 11,
+   "t": 13.5,
+   "lines": [
+    [
+     "KOLUNU",
+     "w"
+    ],
+    [
+     "TAM",
+     "w"
+    ],
+    [
+     "UZAT",
+     "y"
+    ]
+   ]
+  },
   "segments": [
-   {"clip": 11, "start": 31.0, "end": 33.0,
-    "vo": [[0.2, "Kolunu yarım mı uzatıyorsun?"]]},
-   {"clip": 11, "start": 12.0, "end": 13.5,
-    "vo": [[0.2, "Su altından bakalım."]]},
-   {"clip": 11, "t": 13.5, "dur": 4.2,
-    "label": "TAM UZAN", "label_style": "Good",
+   {
+    "clip": 11,
+    "start": 31.0,
+    "end": 33.0,
+    "vo": [
+     [
+      0.2,
+      "Kolunu yarım mı uzatıyorsun?"
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "start": 12.0,
+    "end": 13.5,
+    "vo": [
+     [
+      0.2,
+      "Su altından bakalım."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "t": 13.5,
+    "dur": 4.2,
+    "label": "TAM UZAN",
+    "label_style": "Good",
     "draw": [
-      {"type": "line", "p": [700, 1092, 140, 1140], "color": "green", "w": 12, "at": 0.4, "anim": 0.5},
-      {"type": "dot", "p": [700, 1090], "color": "yellow", "at": 1.0},
-      {"type": "tag", "p": [700, 990], "text": "OMUZ", "color": "yellow", "at": 1.0},
-      {"type": "dot", "p": [130, 1140], "color": "yellow", "at": 1.3},
-      {"type": "tag", "p": [250, 1040], "text": "PARMAK UCU", "color": "yellow", "at": 1.3}],
-    "texts": [{"t0": 1.6, "t1": 4.2, "text": "Omuzdan|*parmak ucuna*", "pos": "top"}],
-    "vo": [[0.3, "Kolun omuzdan parmak ucuna kadar tamamen uzansın."]]},
-   {"clip": 11, "start": 13.5, "end": 16.0,
-    "vo": [[0.2, "Önce parmak uçları girer."]]},
-   {"clip": 11, "start": 62.0, "end": 65.5, "speed": 0.7,
-    "texts": [{"t0": 0.3, "t1": 4.8, "text": "Uzan ve|*1 saniye kay*", "pos": "top"}],
-    "vo": [[0.3, "Uzandıktan sonra bir saniye kay. Acele etme."]]},
-   {"clip": 11, "t": 65.5, "dur": 3.6, "label": "EL İLERİ, AŞAĞI DEĞİL", "label_style": "Label",
+     {
+      "type": "line",
+      "p": [
+       700,
+       1092,
+       140,
+       1140
+      ],
+      "color": "green",
+      "w": 12,
+      "at": 0.4,
+      "anim": 0.5
+     },
+     {
+      "type": "dot",
+      "p": [
+       700,
+       1090
+      ],
+      "color": "yellow",
+      "at": 1.0
+     },
+     {
+      "type": "tag",
+      "p": [
+       700,
+       990
+      ],
+      "text": "OMUZ",
+      "color": "yellow",
+      "at": 1.0
+     },
+     {
+      "type": "dot",
+      "p": [
+       130,
+       1140
+      ],
+      "color": "yellow",
+      "at": 1.3
+     },
+     {
+      "type": "tag",
+      "p": [
+       250,
+       1040
+      ],
+      "text": "PARMAK UCU",
+      "color": "yellow",
+      "at": 1.3
+     }
+    ],
+    "texts": [
+     {
+      "t0": 1.6,
+      "t1": 4.2,
+      "text": "Omuzdan|*parmak ucuna*",
+      "pos": "top"
+     }
+    ],
+    "vo": [
+     [
+      0.3,
+      "Kolun omuzdan parmak ucuna kadar tamamen uzansın."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "start": 13.5,
+    "end": 16.0,
+    "vo": [
+     [
+      0.2,
+      "Önce parmak uçları girer."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "start": 62.0,
+    "end": 65.5,
+    "speed": 0.7,
+    "texts": [
+     {
+      "t0": 0.3,
+      "t1": 4.8,
+      "text": "Uzan ve|*1 saniye kay*",
+      "pos": "top"
+     }
+    ],
+    "vo": [
+     [
+      0.3,
+      "Uzandıktan sonra bir saniye kay. Acele etme."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "t": 65.5,
+    "dur": 3.6,
+    "label": "EL İLERİ, AŞAĞI DEĞİL",
+    "label_style": "Label",
     "draw": [
-      {"type": "arrow", "p": [620, 996, 900, 986], "color": "green", "w": 12, "at": 0.4, "anim": 0.35},
-      {"type": "tag", "p": [880, 900], "text": "İLERİ", "color": "green", "at": 0.6},
-      {"type": "arrow", "p": [560, 1060, 560, 1290], "color": "red", "w": 10, "dash": true, "at": 1.2, "anim": 0.35},
-      {"type": "tag", "p": [560, 1360], "text": "BASTIRMA", "color": "red", "at": 1.4}],
-    "vo": [[0.3, "Elin ileri baksın, suyu aşağı bastırma."]]},
-   {"clip": 12, "start": 13.0, "end": 16.5, "zoom": 1.05,
-    "vo": [[0.3, "Uzun kulaç, daha çok yol."]]}
-  ]},
-
- {"name": "03_suyu_yakala",
-  "hook": ["SUYU", "TUTAMIYORSAN", "İLERLEYEMEZSİN"], "hook_dur": 2.6,
+     {
+      "type": "arrow",
+      "p": [
+       620,
+       996,
+       900,
+       986
+      ],
+      "color": "green",
+      "w": 12,
+      "at": 0.4,
+      "anim": 0.35
+     },
+     {
+      "type": "tag",
+      "p": [
+       880,
+       900
+      ],
+      "text": "İLERİ",
+      "color": "green",
+      "at": 0.6
+     },
+     {
+      "type": "arrow",
+      "p": [
+       560,
+       1060,
+       560,
+       1290
+      ],
+      "color": "red",
+      "w": 10,
+      "dash": true,
+      "at": 1.2,
+      "anim": 0.35
+     },
+     {
+      "type": "tag",
+      "p": [
+       560,
+       1360
+      ],
+      "text": "BASTIRMA",
+      "color": "red",
+      "at": 1.4
+     }
+    ],
+    "vo": [
+     [
+      0.3,
+      "Elin ileri baksın, suyu aşağı bastırma."
+     ]
+    ]
+   },
+   {
+    "clip": 12,
+    "start": 13.0,
+    "end": 16.5,
+    "zoom": 1.05,
+    "vo": [
+     [
+      0.3,
+      "Uzun kulaç, daha çok yol."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "03_suyu_yakala",
+  "hook": [
+   "SUYU",
+   "TUTAMIYORSAN",
+   "İLERLEYEMEZSİN"
+  ],
+  "hook_dur": 2.6,
   "cta": "TAKİP ET • 4. BÖLÜM GELİYOR",
-  "cover": {"clip": 11, "t": 17.5, "lines": [["SUYU", "w"], ["YAKALA", "y"]]},
+  "cover": {
+   "clip": 11,
+   "t": 17.5,
+   "lines": [
+    [
+     "SUYU",
+     "w"
+    ],
+    [
+     "YAKALA",
+     "y"
+    ]
+   ]
+  },
   "segments": [
-   {"clip": 11, "start": 54.5, "end": 57.0,
-    "vo": [[0.2, "Kulaç atıyorsun ama ilerlemiyor musun?"]]},
-   {"clip": 11, "start": 16.2, "end": 17.5,
-    "vo": [[0.1, "Sır yakalamada."]]},
-   {"clip": 11, "t": 17.5, "dur": 4.6,
-    "label": "DİRSEK ELDEN YÜKSEK", "label_style": "Good",
+   {
+    "clip": 11,
+    "start": 54.5,
+    "end": 57.0,
+    "vo": [
+     [
+      0.2,
+      "Kulaç atıyorsun ama ilerlemiyor musun?"
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "start": 16.2,
+    "end": 17.5,
+    "vo": [
+     [
+      0.1,
+      "Sır yakalamada."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "t": 17.5,
+    "dur": 4.6,
+    "label": "DİRSEK ELDEN YÜKSEK",
+    "label_style": "Good",
     "draw": [
-      {"type": "line", "p": [960, 1280, 660, 1364], "color": "cyan", "w": 12, "at": 0.4, "anim": 0.35},
-      {"type": "line", "p": [660, 1364, 280, 1482], "color": "cyan", "w": 12, "at": 0.75, "anim": 0.4},
-      {"type": "dot", "p": [660, 1364], "color": "yellow", "at": 1.2},
-      {"type": "tag", "p": [680, 1250], "text": "DİRSEK", "color": "yellow", "at": 1.2},
-      {"type": "dot", "p": [290, 1480], "color": "yellow", "at": 1.5},
-      {"type": "tag", "p": [300, 1580], "text": "EL", "color": "yellow", "at": 1.5}],
-    "texts": [{"t0": 1.8, "t1": 4.6, "text": "Parmaklar aşağı döner|*önkol suyu tutar*", "pos": "top"}],
-    "vo": [[0.3, "Parmaklar aşağı, dirsek elden yüksek. Suyu önkolunla tut."]]},
-   {"clip": 11, "start": 17.5, "end": 20.5,
-    "vo": [[0.2, "Sonra suyu arkaya, kalçana doğru çek."]]},
-   {"clip": 11, "start": 57.0, "end": 60.0, "speed": 0.6, "label": "ÇEK VE İT", "label_style": "Label",
-    "vo": [[0.3, "Elini kalçana kadar it. Kulacı yarıda bırakma."]]},
-   {"clip": 13, "start": 16.0, "end": 19.5, "zoom": 1.35, "cx": 0.55, "cy": 0.55,
-    "texts": [{"t0": 0.3, "t1": 3.3, "text": "İyi yakalama =|*daha az kulaç*", "pos": "top"}],
-    "vo": [[0.3, "İyi yakalama, daha az kulaç demek."]]}
-  ]},
-
- {"name": "04_ayak_vurusu_kalcadan",
-  "hook": ["AYAK VURUŞUN", "SENİ NEDEN", "İLERLETMİYOR?"], "hook_dur": 2.5,
+     {
+      "type": "line",
+      "p": [
+       960,
+       1280,
+       660,
+       1364
+      ],
+      "color": "cyan",
+      "w": 12,
+      "at": 0.4,
+      "anim": 0.35
+     },
+     {
+      "type": "line",
+      "p": [
+       660,
+       1364,
+       280,
+       1482
+      ],
+      "color": "cyan",
+      "w": 12,
+      "at": 0.75,
+      "anim": 0.4
+     },
+     {
+      "type": "dot",
+      "p": [
+       660,
+       1364
+      ],
+      "color": "yellow",
+      "at": 1.2
+     },
+     {
+      "type": "tag",
+      "p": [
+       680,
+       1250
+      ],
+      "text": "DİRSEK",
+      "color": "yellow",
+      "at": 1.2
+     },
+     {
+      "type": "dot",
+      "p": [
+       290,
+       1480
+      ],
+      "color": "yellow",
+      "at": 1.5
+     },
+     {
+      "type": "tag",
+      "p": [
+       300,
+       1580
+      ],
+      "text": "EL",
+      "color": "yellow",
+      "at": 1.5
+     }
+    ],
+    "texts": [
+     {
+      "t0": 1.8,
+      "t1": 4.6,
+      "text": "Parmaklar aşağı döner|*önkol suyu tutar*",
+      "pos": "top"
+     }
+    ],
+    "vo": [
+     [
+      0.3,
+      "Parmaklar aşağı, dirsek elden yüksek. Suyu önkolunla tut."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "start": 17.5,
+    "end": 20.5,
+    "vo": [
+     [
+      0.2,
+      "Sonra suyu arkaya, kalçana doğru çek."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "start": 57.0,
+    "end": 60.0,
+    "speed": 0.6,
+    "label": "ÇEK VE İT",
+    "label_style": "Label",
+    "vo": [
+     [
+      0.3,
+      "Elini kalçana kadar it. Kulacı yarıda bırakma."
+     ]
+    ]
+   },
+   {
+    "clip": 12,
+    "start": 14.5,
+    "end": 18.0,
+    "zoom": 1.05,
+    "texts": [
+     {
+      "t0": 0.3,
+      "t1": 3.3,
+      "text": "İyi yakalama =|*daha az kulaç*",
+      "pos": "top"
+     }
+    ],
+    "vo": [
+     [
+      0.3,
+      "İyi yakalama, daha az kulaç demek."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "04_ayak_vurusu_kalcadan",
+  "hook": [
+   "AYAK VURUŞUN",
+   "SENİ NEDEN",
+   "İLERLETMİYOR?"
+  ],
+  "hook_dur": 2.5,
   "cta": "TAKİP ET • FİNAL BÖLÜMÜ GELİYOR",
-  "cover": {"clip": 9, "t": 12.2, "zoom": 1.2, "cy": 0.6, "lines": [["AYAK", "w"], ["VURUŞU", "w"], ["KALÇADAN", "y"]]},
+  "cover": {
+   "clip": 9,
+   "t": 12.2,
+   "zoom": 1.2,
+   "cy": 0.6,
+   "lines": [
+    [
+     "AYAK",
+     "w"
+    ],
+    [
+     "VURUŞU",
+     "w"
+    ],
+    [
+     "KALÇADAN",
+     "y"
+    ]
+   ]
+  },
   "segments": [
-   {"clip": 9, "start": 9.7, "end": 12.2, "zoom": 1.2, "cy": 0.6,
-    "vo": [[0.2, "Ayak vuruşun seni neden ilerletmiyor?"]]},
-   {"clip": 9, "t": 12.2, "dur": 4.2, "zoom": 1.2, "cy": 0.6,
-    "label": "VURUŞ ALANI", "label_style": "Label",
+   {
+    "clip": 9,
+    "start": 9.7,
+    "end": 12.2,
+    "zoom": 1.2,
+    "cy": 0.6,
+    "vo": [
+     [
+      0.2,
+      "Ayak vuruşun seni neden ilerletmiyor?"
+     ]
+    ]
+   },
+   {
+    "clip": 9,
+    "t": 12.2,
+    "dur": 4.2,
+    "zoom": 1.2,
+    "cy": 0.6,
+    "label": "VURUŞ ALANI",
+    "label_style": "Label",
     "draw": [
-      {"type": "line", "p": [20, 815, 1000, 815], "color": "yellow", "w": 8, "dash": true, "at": 0.4, "anim": 0.45},
-      {"type": "line", "p": [20, 1105, 1000, 1105], "color": "yellow", "w": 8, "dash": true, "at": 0.7, "anim": 0.45},
-      {"type": "dot", "p": [380, 940], "color": "cyan", "at": 1.2},
-      {"type": "tag", "p": [380, 1190], "text": "HAREKET KALÇADAN", "color": "cyan", "at": 1.2}],
-    "texts": [{"t0": 1.6, "t1": 4.2, "text": "Ayaklar *vücudun*|*hizasına yakın*", "pos": "top"}],
-    "vo": [[0.3, "Ayaklar vücudun hizasında kalsın. Büyük vuruş fren yapar."]]},
-   {"clip": 11, "start": 36.0, "end": 38.2,
-    "vo": [[0.2, "Hareket kalçadan başlar."]]},
-   {"clip": 11, "t": 38.2, "dur": 4.2,
-    "label": "DİZ HAFİF BÜKÜK", "label_style": "Good",
+     {
+      "type": "line",
+      "p": [
+       20,
+       815,
+       1000,
+       815
+      ],
+      "color": "yellow",
+      "w": 8,
+      "dash": true,
+      "at": 0.4,
+      "anim": 0.45
+     },
+     {
+      "type": "line",
+      "p": [
+       20,
+       1105,
+       1000,
+       1105
+      ],
+      "color": "yellow",
+      "w": 8,
+      "dash": true,
+      "at": 0.7,
+      "anim": 0.45
+     },
+     {
+      "type": "dot",
+      "p": [
+       380,
+       940
+      ],
+      "color": "cyan",
+      "at": 1.2
+     },
+     {
+      "type": "tag",
+      "p": [
+       380,
+       1190
+      ],
+      "text": "HAREKET KALÇADAN",
+      "color": "cyan",
+      "at": 1.2
+     }
+    ],
+    "texts": [
+     {
+      "t0": 1.6,
+      "t1": 4.2,
+      "text": "Ayaklar *vücudun*|*hizasına yakın*",
+      "pos": "top"
+     }
+    ],
+    "vo": [
+     [
+      0.3,
+      "Ayaklar vücudun hizasında kalsın. Büyük vuruş fren yapar."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "start": 36.0,
+    "end": 38.2,
+    "vo": [
+     [
+      0.2,
+      "Hareket kalçadan başlar."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "t": 38.2,
+    "dur": 4.2,
+    "label": "DİZ HAFİF BÜKÜK",
+    "label_style": "Good",
     "draw": [
-      {"type": "line", "p": [1075, 1052, 735, 1096], "color": "cyan", "w": 12, "at": 0.4, "anim": 0.3},
-      {"type": "line", "p": [730, 1100, 70, 1495], "color": "cyan", "w": 12, "at": 0.7, "anim": 0.4},
-      {"type": "dot", "p": [732, 1097], "color": "yellow", "at": 1.1},
-      {"type": "tag", "p": [760, 990], "text": "DİZ", "color": "yellow", "at": 1.1}],
-    "texts": [{"t0": 1.5, "t1": 4.2, "text": "Bilek gevşek|*kamçı gibi*", "pos": "top"}],
-    "vo": [[0.3, "Diz hafif bükülür, ayak bileği gevşek kalır. Tıpkı bir kamçı gibi."]]},
-   {"clip": 9, "start": 12.2, "end": 15.4, "zoom": 1.2, "cy": 0.6,
-    "texts": [{"t0": 0.3, "t1": 3.1, "text": "Küçük • hızlı •|*sürekli*", "pos": "top"}],
-    "vo": [[0.3, "Küçük, hızlı ve sürekli."]]}
-  ]},
-
- {"name": "05_tam_kulac_4_adim",
-  "hook": ["SERBEST STİL", "4 ADIMDA", "BÖYLE GÖRÜNÜR"], "hook_dur": 2.8,
+     {
+      "type": "line",
+      "p": [
+       1075,
+       1052,
+       735,
+       1096
+      ],
+      "color": "cyan",
+      "w": 12,
+      "at": 0.4,
+      "anim": 0.3
+     },
+     {
+      "type": "line",
+      "p": [
+       730,
+       1100,
+       70,
+       1495
+      ],
+      "color": "cyan",
+      "w": 12,
+      "at": 0.7,
+      "anim": 0.4
+     },
+     {
+      "type": "dot",
+      "p": [
+       732,
+       1097
+      ],
+      "color": "yellow",
+      "at": 1.1
+     },
+     {
+      "type": "tag",
+      "p": [
+       760,
+       990
+      ],
+      "text": "DİZ",
+      "color": "yellow",
+      "at": 1.1
+     }
+    ],
+    "texts": [
+     {
+      "t0": 1.5,
+      "t1": 4.2,
+      "text": "Bilek gevşek|*kamçı gibi*",
+      "pos": "top"
+     }
+    ],
+    "vo": [
+     [
+      0.3,
+      "Diz hafif bükülür, ayak bileği gevşek kalır. Tıpkı bir kamçı gibi."
+     ]
+    ]
+   },
+   {
+    "clip": 9,
+    "start": 12.2,
+    "end": 15.4,
+    "zoom": 1.2,
+    "cy": 0.6,
+    "texts": [
+     {
+      "t0": 0.3,
+      "t1": 3.1,
+      "text": "Küçük • hızlı •|*sürekli*",
+      "pos": "top"
+     }
+    ],
+    "vo": [
+     [
+      0.3,
+      "Küçük, hızlı ve sürekli."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "05_tam_kulac_4_adim",
+  "hook": [
+   "SERBEST STİL",
+   "4 ADIMDA",
+   "BÖYLE GÖRÜNÜR"
+  ],
+  "hook_dur": 2.8,
   "cta": "YORUMA YAZ: SIRADAKİ STİL?",
-  "cover": {"clip": 12, "t": 15.0, "zoom": 1.05, "lines": [["SERBEST STİL", "w"], ["4 ADIM", "y"]]},
+  "cover": {
+   "clip": 12,
+   "t": 15.0,
+   "zoom": 1.05,
+   "lines": [
+    [
+     "SERBEST STİL",
+     "w"
+    ],
+    [
+     "4 ADIM",
+     "y"
+    ]
+   ]
+  },
   "segments": [
-   {"clip": 13, "start": 11.5, "end": 15.0, "zoom": 1.35, "cx": 0.55, "cy": 0.55,
-    "vo": [[0.2, "Serbest stil kulacı dört adımdır."]]},
-   {"clip": 11, "start": 62.0, "end": 64.5, "speed": 0.7, "label": "1 • UZAN", "label_style": "Label",
-    "vo": [[0.3, "Bir: uzan."]]},
-   {"clip": 11, "start": 14.0, "end": 15.6, "speed": 0.6, "label": "2 • YAKALA", "label_style": "Label",
-    "vo": [[0.3, "İki: yakala. Dirsek elden yüksek."]]},
-   {"clip": 11, "start": 54.5, "end": 56.5, "speed": 0.6, "label": "3 • ÇEK", "label_style": "Label",
-    "vo": [[0.3, "Üç: çek. Suyu arkaya."]]},
-   {"clip": 12, "start": 10.5, "end": 11.9, "speed": 0.5, "label": "4 • İT", "label_style": "Label",
-    "vo": [[0.3, "Dört: it. Kalçana kadar."]]},
-   {"clip": 12, "start": 13.0, "end": 18.5, "zoom": 1.05, "label": "HEPSİ BİR ARADA", "label_style": "Good",
-    "vo": [[0.4, "Hepsi bir arada: uzan, yakala, çek, it."]]},
-   {"clip": 4, "start": 71.0, "end": 76.0, "zoom": 1.2, "cy": 0.6,
-    "vo": [[0.3, "Serinin sonuna geldik. Sıradaki stil ne olsun? Yorumlara yaz."]]}
-  ]}
+   {
+    "clip": 11,
+    "start": 10.0,
+    "end": 13.5,
+    "vo": [
+     [
+      0.2,
+      "Serbest stil kulacı dört adımdır."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "start": 62.0,
+    "end": 64.5,
+    "speed": 0.7,
+    "label": "1 • UZAN",
+    "label_style": "Label",
+    "vo": [
+     [
+      0.3,
+      "Bir: uzan."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "start": 14.0,
+    "end": 15.6,
+    "speed": 0.6,
+    "label": "2 • YAKALA",
+    "label_style": "Label",
+    "vo": [
+     [
+      0.3,
+      "İki: yakala. Dirsek elden yüksek."
+     ]
+    ]
+   },
+   {
+    "clip": 11,
+    "start": 54.5,
+    "end": 56.5,
+    "speed": 0.6,
+    "label": "3 • ÇEK",
+    "label_style": "Label",
+    "vo": [
+     [
+      0.3,
+      "Üç: çek. Suyu arkaya."
+     ]
+    ]
+   },
+   {
+    "clip": 12,
+    "start": 10.5,
+    "end": 11.9,
+    "speed": 0.5,
+    "label": "4 • İT",
+    "label_style": "Label",
+    "vo": [
+     [
+      0.3,
+      "Dört: it. Kalçana kadar."
+     ]
+    ]
+   },
+   {
+    "clip": 12,
+    "start": 13.0,
+    "end": 18.5,
+    "zoom": 1.05,
+    "label": "HEPSİ BİR ARADA",
+    "label_style": "Good",
+    "vo": [
+     [
+      0.4,
+      "Hepsi bir arada: uzan, yakala, çek, it."
+     ]
+    ]
+   },
+   {
+    "clip": 4,
+    "start": 71.0,
+    "end": 76.0,
+    "zoom": 1.2,
+    "cy": 0.6,
+    "vo": [
+     [
+      0.3,
+      "Serinin sonuna geldik. Sıradaki stil ne olsun? Yorumlara yaz."
+     ]
+    ]
+   }
+  ]
+ }
 ]
