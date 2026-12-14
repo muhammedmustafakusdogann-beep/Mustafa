@@ -9,6 +9,7 @@ YouTube'daki yüzme videolarını, izlenme alan ve para kazandıran **Shorts** i
 | [03-baslik-aciklama-etiket.md](03-baslik-aciklama-etiket.md) | Başlık kalıpları, açıklama şablonu, hashtag setleri, sabitlenmiş yorum örnekleri |
 | [04-cekim-ve-kurgu.md](04-cekim-ve-kurgu.md) | Telefonla havuz çekimi, kurgu kuralları, ses, kapak, yasal/etik uyarılar |
 | [araclar/shorts_yap.sh](araclar/shorts_yap.sh) | Elindeki yatay videoyu tek komutla 1080x1920 Shorts'a çeviren script |
+| [CLAUDE.md](CLAUDE.md) ve [.claude/agents/](.claude/agents/) | Claude için proje kuralları ve 5 özel ajan: senarist, başlık/SEO, video mühendisi, kod inceleyici, araştırmacı |
 
 ## Hızlı başlangıç: ilk Short'u 10 dakikada çıkar
 
