@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "CB Safir",
+    "slug": "cb-safir",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/images/icon.png",
+    "scheme": "cbsafir",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#0a1f4d",
+    "ios": { "bundleIdentifier": "com.cbsafir.emlak", "supportsTablet": true },
+    "android": {
+      "package": "com.cbsafir.emlak",
+      "adaptiveIcon": { "backgroundColor": "#0a1f4d", "foregroundImage": "./assets/images/android-on.png" },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": { "output": "server", "favicon": "./assets/images/favicon.png" },
+    "plugins": [
+      "expo-router",
+      ["expo-splash-screen", { "backgroundColor": "#0a1f4d", "image": "./assets/images/splash.png", "imageWidth": 120 }],
+      ["expo-image-picker", { "photosPermission": "İlan fotoğrafı eklemek için fotoğraflarına erişim gerekiyor." }]
+    ],
+    "experiments": { "typedRoutes": true, "reactCompiler": true }
+  }
+}
