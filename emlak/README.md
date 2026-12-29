@@ -10,14 +10,20 @@ npx expo start --web        # bilgisayarda aç
 npx tsc --noEmit            # tür denetimi
 ```
 
-## Yayınlama (Expo Hosting)
+## Yayınlama (Expo Hosting, `mkfitness` hesabı, `cb-safir` projesi)
+
+Site adresi sunucuda çalışırken okunur, bu yüzden komut satırına değil `.env.local` dosyasına yazılır:
 
 ```
-EXPO_PUBLIC_SITE_URL=https://cb-safir.expo.app npx expo export --platform web
-npx eas-cli@latest deploy           # yalnızca bağlantıyı bilenlerin açtığı önizleme
-EXPO_PUBLIC_YAYIN=1 ...             # Google'a açık asıl sürüm derlenirken eklenir
-npx eas-cli@latest deploy --prod
+EXPO_PUBLIC_SITE_URL=https://cb-safir--onizleme.expo.app
 ```
+
+```
+npx expo export --platform web
+npx eas-cli@latest deploy --alias onizleme   # önizleme: bağlantıyı bilen açar, Google'a kapalı
+```
+
+Asıl yayında `.env.local` içindeki adres `https://cb-safir.expo.app` olur, `EXPO_PUBLIC_YAYIN=1` eklenir ve `deploy --prod` kullanılır.
 
 ## Ayarlar
 
