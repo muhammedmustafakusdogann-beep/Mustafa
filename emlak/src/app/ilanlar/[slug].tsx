@@ -99,7 +99,8 @@ export default function IlanDetay() {
               </View>
             )}
             <T style={{ maxWidth: 680 }}>{i.aciklama}</T>
-            {i.dogrulama ? <Dugme tip="cizgi" ikon="shield-checkmark-outline" onPress={() => Linking.openURL(i.dogrulama!)} style={{ alignSelf: 'flex-start' }}>Doğrulanmış ilanı aç</Dugme> : null}
+            {i.dogrulama ? <Dugme tip="cizgi" ikon="shield-checkmark-outline" onPress={() => Linking.openURL(i.dogrulama!)} style={{ alignSelf: 'flex-start' }}>Doğrulanmış ilanı aç</Dugme>
+              : <Dugme tip="cizgi" ikon="open-outline" onPress={() => Linking.openURL(OFIS.magaza)} style={{ alignSelf: 'flex-start' }}>sahibinden mağazamızda gör</Dugme>}
           </View>
         </View>
         <View style={{ flex: genis ? 1 : undefined, gap: 28, paddingHorizontal: genis ? 0 : 20 }}>

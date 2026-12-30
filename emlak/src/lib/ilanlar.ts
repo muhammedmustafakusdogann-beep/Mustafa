@@ -41,48 +41,108 @@ export const ISLEM: Record<Islem, string> = {
 };
 export const TUR: Record<Tur, string> = { konut: 'Konut', isyeri: 'İş yeri', arsa: 'Arsa' };
 
-const bos = { brut: null, net: null, oda: null, kat: null, binaYasi: null, dogrulama: null, yayinda: true, oneCikan: false };
+const bos = {
+  islem: 'satilik', tur: 'konut', brut: null, net: null, oda: null, kat: null, binaYasi: null,
+  dogrulama: null, yayinda: true, oneCikan: false,
+} as const;
 
-/** Ofisin kendi reklamlarından alınan ilanlar. Veritabanı bağlanınca oradaki kayıtlar kullanılır. */
+/** Emir Ekici'nin sahibinden.com mağaza listesinden, 30 Aralık 2026. Veritabanı bağlanınca oradaki kayıtlar kullanılır. */
 export const ORNEKLER: Ilan[] = [
   {
-    ...bos, id: '1', slug: 'nikah-sarayi-karsisi-5-1-daire', baslik: 'Nikâh Sarayı karşısında geniş 5+1 daire',
-    islem: 'satilik', tur: 'konut', fiyat: 6750000, ilce: 'Malatya', bolge: 'Nikâh Sarayı karşısı',
-    brut: 300, net: 285, oda: '5+1', kat: '1. kat', binaYasi: 1, oneCikan: true,
-    aciklama: 'Merkezi konumda, geniş ve ferah bir yaşam alanı. 285 m² net kullanım alanı ve 5+1 oda düzeniyle kalabalık aileler için uygun.',
-    fotolar: [require('@/assets/ilan/nikah-1.jpg')],
+    ...bos, id: 's1', slug: 'hatunsuyu-luks-villa', baslik: 'Hatunsuyu’nda lüks villa', fiyat: 13500000,
+    ilce: 'Battalgazi', bolge: 'Hatunsuyu', oneCikan: true,
+    aciklama: 'Hatunsuyu’nda satılık lüks villa.',
+    fotolar: [require('@/assets/ilan/hatunsuyu-villa.jpg')],
   },
   {
-    ...bos, id: '2', slug: 'sapphire-plaza-2-1-ofis', baslik: 'Sapphire Plaza’da 2+1 ofis',
-    islem: 'satilik', tur: 'isyeri', fiyat: null, ilce: 'Malatya', bolge: 'Sapphire Plaza', oda: '2+1', oneCikan: true,
-    aciklama: 'Sapphire Plaza’da satılık 2+1 ofis. Binada resepsiyon, zemin katta mağazalar var.',
-    fotolar: [require('@/assets/ilan/sapphire-1.jpg'), require('@/assets/ilan/sapphire-3.jpg'), require('@/assets/ilan/sapphire-2.jpg')],
+    ...bos, id: 's2', slug: 'koyunoglu-1-1-daireler', baslik: 'Koyunoğlu Mahallesi’nde 1+1 daireler', fiyat: 2750000,
+    ilce: 'Yeşilyurt', bolge: 'Koyunoğlu Mah.', oda: '1+1',
+    aciklama: 'Koyunoğlu Mahallesi’nde satılık 1+1 daireler. Mahallede 2+1 ilanımız da var.',
+    fotolar: [require('@/assets/ilan/koyunoglu-1-1.jpg')],
   },
   {
-    ...bos, id: '3', slug: 'bostanbasi-7778-m2-arsa', baslik: 'Bostanbaşı’nda konut imarlı 7.778 m² arsa',
-    islem: 'kat-karsiligi', tur: 'arsa', fiyat: null, ilce: 'Yeşilyurt', bolge: 'Bostanbaşı', brut: 7778, oneCikan: true,
-    aciklama: 'Merkez kanala yürüme mesafesinde, Bostanbaşı Yolu’na yakın, konut imarlı arsa. Kat karşılığı anlaşmaya uygun.',
-    fotolar: [require('@/assets/ilan/bostanbasi-1.jpg')],
+    ...bos, id: 's3', slug: 'koyunoglu-2-1-daireler', baslik: 'Koyunoğlu Mahallesi’nde 2+1 daireler', fiyat: 4000000,
+    ilce: 'Yeşilyurt', bolge: 'Koyunoğlu Mah.', oda: '2+1',
+    aciklama: 'Koyunoğlu Mahallesi’nde satılık 2+1 daireler. Mahallede 1+1 ilanımız da var.',
+    fotolar: [require('@/assets/ilan/koyunoglu-2-1.jpg')],
   },
   {
-    ...bos, id: '4', slug: 'sitmapinari-230-m2-depolu-dukkan', baslik: 'Sıtmapınarı’nda 230 m² depolu dükkân',
-    islem: 'kiralik', tur: 'isyeri', fiyat: null, ilce: 'Malatya', bolge: 'Sıtmapınarı', brut: 230,
-    aciklama: 'Sıtmapınarı’nda cadde üzerinde, deposuyla birlikte kiralık dükkân.',
-    fotolar: [require('@/assets/ilan/sitmapinari-1.jpg')],
+    ...bos, id: 's4', slug: 'cosnuk-3-1-daire', baslik: 'Çöşnük’te 3+1 daire', fiyat: 2400000,
+    ilce: 'Battalgazi', bolge: 'Çöşnük', oda: '3+1',
+    aciklama: 'Çöşnük’te satılık 3+1 daire.',
+    fotolar: [require('@/assets/ilan/cosnuk-3-1.jpg')],
   },
   {
-    ...bos, id: '5', slug: 'devren-franchise-kafe', baslik: 'Devren franchise kafe',
-    islem: 'devren', tur: 'isyeri', fiyat: 35000000, ilce: 'Malatya', bolge: 'Konum için arayın', temsili: true,
-    aciklama: 'Kurulu düzeniyle devredilecek franchise kafe. Yazılı tutar devir bedelidir. Ayrıntılar için arayın.',
-    fotolar: [require('@/assets/ilan/kafe-1.jpg')],
+    ...bos, id: 's5', slug: 'sehir-merkezi-esyali-daire', baslik: 'Şehir merkezinde eşyalı daire', fiyat: 2650000,
+    ilce: 'Battalgazi', bolge: 'Şehir merkezi',
+    aciklama: 'Şehir merkezinde, eşyasıyla birlikte satılık daire.',
+    fotolar: [require('@/assets/ilan/merkez-esyali.jpg')],
   },
   {
-    ...bos, id: '6', slug: 'merkez-yesilyurt-kat-karsiligi-arsalar', baslik: 'Merkez ve Yeşilyurt’ta kat karşılığı arsalar',
-    islem: 'kat-karsiligi', tur: 'arsa', fiyat: null, ilce: 'Yeşilyurt', bolge: 'Merkez ve Yeşilyurt', temsili: true,
-    aciklama: 'Farklı metrekarelerde, ticari ve konut imarlı, imzaya hazır arsalar. Size uygun parseli konuşmak için arayın.',
-    fotolar: [require('@/assets/ilan/arsalar-1.jpg')],
+    ...bos, id: 's6', slug: 'zaviye-3-1-daire', baslik: 'Zaviye Mahallesi’nde 3+1 daire', fiyat: 4750000,
+    ilce: 'Yeşilyurt', bolge: 'Zaviye Mah.', oda: '3+1',
+    aciklama: 'Zaviye Mahallesi’nde satılık 3+1 daire.',
+    fotolar: [require('@/assets/ilan/zaviye-3-1.jpg')],
+  },
+  {
+    ...bos, id: 's7', slug: 'cevatpasa-site-ici-luks-villa', baslik: 'Cevatpaşa’da site içinde lüks villa', fiyat: 10900000,
+    ilce: 'Yeşilyurt', bolge: 'Cevatpaşa', oneCikan: true,
+    aciklama: 'Cevatpaşa’da, site içinde satılık lüks villa.',
+    fotolar: [require('@/assets/ilan/cevatpasa-villa.jpg')],
+  },
+  {
+    ...bos, id: 's8', slug: 'livadi-konutlari-daire', baslik: 'Livadi Konutları’nda satılık daire', fiyat: 4500000,
+    ilce: 'Yeşilyurt', bolge: 'Livadi Konutları',
+    aciklama: 'Livadi Konutları’nda satılık daire.',
+    fotolar: [require('@/assets/ilan/livadi.jpg')],
+  },
+  {
+    ...bos, id: 's9', slug: 'zaviye-2-1-daireler', baslik: 'Zaviye Mahallesi’nde 2+1 daireler', fiyat: 3250000,
+    ilce: 'Yeşilyurt', bolge: 'Zaviye Mah.', oda: '2+1',
+    aciklama: 'Zaviye Mahallesi’nde satılık 2+1 daireler.',
+    fotolar: [require('@/assets/ilan/zaviye-2-1.jpg')],
+  },
+  {
+    ...bos, id: 's10', slug: 'gozde-vizyon-evleri-daire', baslik: 'Gözde Vizyon Evleri’nde satılık daire', fiyat: 5100000,
+    ilce: 'Yeşilyurt', bolge: 'Gözde Vizyon Evleri',
+    aciklama: 'Gözde Vizyon Evleri’nde satılık daire.',
+    fotolar: [require('@/assets/ilan/gozde-vizyon.jpg')],
+  },
+  {
+    ...bos, id: 's11', slug: 'firat-mahallesi-3-1-daire', baslik: 'Fırat Mahallesi’nde 3+1 daire', fiyat: 3400000,
+    ilce: 'Battalgazi', bolge: 'Fırat Mah.', oda: '3+1',
+    aciklama: 'Fırat Mahallesi’nde satılık 3+1 daire.',
+    fotolar: [require('@/assets/ilan/firat-3-1.jpg')],
+  },
+  {
+    ...bos, id: 's12', slug: 'tecde-4-5-1-luks-daire', baslik: 'Tecde’de full yapılı 4,5+1 lüks daire', fiyat: 5450000,
+    ilce: 'Yeşilyurt', bolge: 'Tecde', oda: '4,5+1', oneCikan: true,
+    aciklama: 'Tecde’de satılık, full yapılı 4,5+1 lüks daire.',
+    fotolar: [require('@/assets/ilan/tecde-4-5-1.jpg')],
+  },
+  {
+    ...bos, id: 's13', slug: 'bahcebasi-toki-3-1-daire', baslik: 'Bahçebaşı TOKİ Konutları’nda 3+1 daire', fiyat: 3500000,
+    ilce: 'Battalgazi', bolge: 'Bahçebaşı TOKİ', oda: '3+1',
+    aciklama: 'Bahçebaşı TOKİ Konutları’nda satılık 3+1 daire.',
+    fotolar: [require('@/assets/ilan/bahcebasi-toki.jpg')],
+  },
+  {
+    ...bos, id: 's14', slug: 'bostanbasi-toki-3-1-daire', baslik: 'Bostanbaşı TOKİ’de 3+1 daire', fiyat: 4500000,
+    ilce: 'Yeşilyurt', bolge: 'Bostanbaşı TOKİ', oda: '3+1',
+    aciklama: 'Bostanbaşı TOKİ’de satılık 3+1 daire.',
+    fotolar: [require('@/assets/ilan/bostanbasi-toki.jpg')],
+  },
+  {
+    ...bos, id: 's15', slug: 'zaviye-dubleks-daire', baslik: 'Zaviye Mahallesi’nde dubleks daire', fiyat: 5000000,
+    ilce: 'Yeşilyurt', bolge: 'Zaviye Mah.',
+    aciklama: 'Zaviye Mahallesi’nde satılık dubleks daire.',
+    fotolar: [require('@/assets/ilan/zaviye-dubleks.jpg')],
   },
 ];
+
+/** Yalnızca içinde ilan bulunan işlemler süzgeçte görünür */
+export const varOlanIslemler = (l: Ilan[]) =>
+  (Object.entries(ISLEM) as [Islem, string][]).filter(([k]) => l.some((i) => i.yayinda && i.islem === k));
 
 export const sayi = (n: number) => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 export const tl = (n: number) => `${sayi(n)} TL`;

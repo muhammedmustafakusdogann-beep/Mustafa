@@ -24,6 +24,7 @@ export default function Iletisim() {
             <Dugme ikon="call" onPress={ara}>Ara</Dugme>
             <Dugme ikon="logo-whatsapp" tip="lacivert" onPress={() => whatsapp('Merhaba, bilgi almak istiyorum.')}>WhatsApp</Dugme>
             <Dugme ikon="navigate-outline" tip="cizgi" onPress={() => Linking.openURL(`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${OFIS.ad} Malatya`)}`)}>Haritada bul</Dugme>
+            <Dugme ikon="open-outline" tip="cizgi" onPress={() => Linking.openURL(OFIS.magaza)}>sahibinden mağazamız</Dugme>
           </View>
           <View style={{ borderTopWidth: 2, borderColor: R.lacivert, paddingTop: 16, gap: 12 }}>
             <View><T b="kucuk" renk={R.soluk}>Ofis</T><T>{OFIS.bolge}</T></View>

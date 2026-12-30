@@ -31,7 +31,7 @@ const satira = ({ id, binaYasi, oneCikan, temsili, ilanNo, ek, ...i }: Ilan) => 
   ilan_no: ilanNo || null, ek: ek ?? [],
 });
 
-const ILAN_ANAHTARI = 'safir-deneme-ilanlar';
+const ILAN_ANAHTARI = 'safir-deneme-ilanlar-2';
 const FAV_ANAHTARI = 'safir-favoriler';
 
 type Depo = {

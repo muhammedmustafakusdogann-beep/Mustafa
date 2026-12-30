@@ -28,7 +28,7 @@ export function IlanKart({ i }: { i: Ilan }) {
           <View style={{ padding: 16, gap: 4, flex: 1 }}>
             <T b="b3" renk={R.lacivert}>{fiyatYaz(i)}</T>
             <T b="kalin" style={{ fontFamily: F.o }}>{i.baslik}</T>
-            <T b="kucuk" renk={R.soluk}>{[i.bolge, ...ozellikler(i).slice(0, 2).map(([a, d]) => (a === 'Oda' || a === 'Alan' ? d : `${d} ${a.toLocaleLowerCase('tr')}`))].join(' · ')}</T>
+            <T b="kucuk" renk={R.soluk}>{[`${i.bolge}, ${i.ilce}`, ...ozellikler(i).slice(0, 2).map(([a, d]) => (a === 'Oda' || a === 'Alan' ? d : `${d} ${a.toLocaleLowerCase('tr')}`))].join(' · ')}</T>
           </View>
         </Pressable>
       </Link>

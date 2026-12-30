@@ -8,12 +8,12 @@ import { IlanIzgara } from '@/components/ilan-kart';
 import { Ic, Sayfa } from '@/components/sayfa';
 import { Alan, Dugme, Ikon, Secim, T, useGenis, type IkonAdi } from '@/components/ui';
 import { useDepo } from '@/lib/depo';
-import { type Islem } from '@/lib/ilanlar';
+import { varOlanIslemler, type Islem } from '@/lib/ilanlar';
 import { OFIS, R, ara, whatsapp } from '@/lib/marka';
 import { ustveri } from '@/lib/ustveri';
 
 export const generateMetadata = async () =>
-  ustveri('', 'Malatya’da satılık ve kiralık daire, iş yeri ve arsa ilanları. Evinizin değerini öğrenin, kredinizi hesaplayın.');
+  ustveri('', 'Malatya Yeşilyurt ve Battalgazi’de satılık daire ve villa ilanları. Evinizin değerini öğrenin, kredinizi hesaplayın.');
 
 export default function AnaSayfa() {
   const genis = useGenis();
@@ -21,23 +21,23 @@ export default function AnaSayfa() {
   const acik = ilanlar.filter((i) => i.yayinda);
   const [islem, setIslem] = useState<Islem>('satilik');
   const [q, setQ] = useState('');
-  const bul = () => router.push({ pathname: '/ilanlar', params: { islem, ...(q.trim() ? { q: q.trim() } : {}) } });
+  const islemler = varOlanIslemler(ilanlar);
+  const bul = () => router.push({ pathname: '/ilanlar', params: { ...(islemler.length > 1 ? { islem } : {}), ...(q.trim() ? { q: q.trim() } : {}) } });
 
   return (
     <Sayfa>
-      <View style={{ backgroundColor: R.lacivert, minHeight: genis ? 610 : 730, overflow: 'hidden' }}>
+      <View style={{ backgroundColor: R.lacivert, minHeight: genis ? 590 : 690, overflow: 'hidden' }}>
         <Image source={require('@/assets/images/malatya.svg')} style={StyleSheet.absoluteFill} contentFit="cover" contentPosition="bottom right" />
         <LinearGradient colors={['rgba(10,31,77,.92)', 'rgba(10,31,77,.5)', 'rgba(10,31,77,0)']} locations={[0, 0.5, 0.8]} style={StyleSheet.absoluteFill} />
         <Ic style={{ paddingTop: genis ? 64 : 34, gap: genis ? 32 : 24 }}>
           <View style={{ gap: 14, maxWidth: 640 }}>
             <T b={genis ? 'dev' : 'b1'} renk="#fff">Malatya’da doğru yatırım, güvenli gelecek</T>
-            <T renk="#e3e9f6" style={{ maxWidth: 500 }}>Satılık ve kiralık daireler, iş yerleri ve arsalar. Aradığınızı {OFIS.danisman} ile yerinde görün.</T>
+            <T renk="#e3e9f6" style={{ maxWidth: 500 }}>Yeşilyurt ve Battalgazi’de satılık daireler ve villalar. Aradığınızı {OFIS.danisman} ile yerinde görün.</T>
           </View>
           <View style={[s.arama, genis && { maxWidth: 720 }]}>
-            <Secim acik="İşlem" deger={islem} sec={setIslem}
-              secenekler={[['satilik', 'Satılık'], ['kiralik', 'Kiralık'], ['devren', 'Devren'], ['kat-karsiligi', 'Kat karşılığı']]} />
+            {islemler.length > 1 && <Secim acik="İşlem" deger={islem} sec={setIslem} secenekler={islemler} />}
             <View style={{ flexDirection: genis ? 'row' : 'column', gap: 12, alignItems: genis ? 'flex-end' : 'stretch' }}>
-              <Alan etiket="Mahalle, semt ya da oda sayısı" value={q} onChangeText={setQ} onSubmitEditing={bul} returnKeyType="search" placeholder="Bostanbaşı, 5+1…" style={genis ? { flex: 1 } : undefined} />
+              <Alan etiket="Mahalle, semt ya da oda sayısı" value={q} onChangeText={setQ} onSubmitEditing={bul} returnKeyType="search" placeholder="Zaviye, 3+1, villa…" style={genis ? { flex: 1 } : undefined} />
               <Dugme ikon="search" tip="lacivert" onPress={bul} style={{ minHeight: 50 }}>İlanları göster</Dugme>
             </View>
           </View>
@@ -49,7 +49,7 @@ export default function AnaSayfa() {
           <T b="b2">Öne çıkan ilanlar</T>
           <Dugme href="/ilanlar" tip="cizgi">{`Tüm ilanlar${acik.length ? ` (${acik.length})` : ''}`}</Dugme>
         </View>
-        <IlanIzgara ilanlar={[...acik.filter((i) => i.oneCikan), ...acik.filter((i) => !i.oneCikan)].slice(0, 3)} />
+        <IlanIzgara ilanlar={[...acik.filter((i) => i.oneCikan), ...acik.filter((i) => !i.oneCikan)].slice(0, 6)} />
       </Ic>
 
       <View style={{ backgroundColor: R.altin }}>

@@ -6,5 +6,6 @@ export const OFIS = {
   telefon: '0530 743 88 49',
   telefonUluslararasi: '905307438849',
   yetkiBelgesi: '4400216',
+  magaza: 'https://coldwellbankersafir.sahibinden.com/satilik?userId=aI4Wvn07YfYkgzaPgHkRPmg',
   bolge: 'Tecde, Yeşilyurt / Malatya',
 };

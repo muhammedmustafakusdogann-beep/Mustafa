@@ -6,7 +6,7 @@ import { IlanIzgara } from '@/components/ilan-kart';
 import { Baslik, Ic, Sayfa } from '@/components/sayfa';
 import { Alan, Dugme, Secim, T, useGenis } from '@/components/ui';
 import { useDepo } from '@/lib/depo';
-import { ISLEM, TUR, rakam, sade, sayi, type Islem, type Tur } from '@/lib/ilanlar';
+import { ISLEM, TUR, rakam, sade, sayi, varOlanIslemler, type Islem, type Tur } from '@/lib/ilanlar';
 import { R, whatsapp } from '@/lib/marka';
 import { ustveri } from '@/lib/ustveri';
 
@@ -33,6 +33,8 @@ export default function Ilanlar() {
   // Fiyatı yazılmayanlar sıralamada sona kalır
   if (sira !== 'yeni')
     liste.sort((a, b) => (a.fiyat === null ? 1 : b.fiyat === null ? -1 : sira === 'ucuz' ? a.fiyat - b.fiyat : b.fiyat - a.fiyat));
+  const islemler = varOlanIslemler(ilanlar);
+  const turler = (Object.entries(TUR) as [Tur, string][]).filter(([k]) => ilanlar.some((i) => i.yayinda && i.tur === k));
   const suzgec = !!(p.islem || p.tur || p.q || sinir);
   const temizle = () => { setEnCok(''); sec({ islem: undefined, tur: undefined, q: undefined }); };
 
@@ -47,14 +49,14 @@ export default function Ilanlar() {
             <Alan etiket="Ara" value={p.q ?? ''} onChangeText={(q) => sec({ q: q || undefined })} placeholder="Mahalle, semt, oda sayısı" style={genis ? { flex: 2 } : undefined} />
             {ayrinti && <Alan etiket="En yüksek fiyat" value={enCok} onChangeText={(v) => setEnCok(rakam(v) ? sayi(rakam(v)) : '')} keyboardType="number-pad" placeholder="Sınır yok" ek="TL" style={genis ? { flex: 1 } : undefined} />}
           </View>
-          <Secim acik="İşlem" deger={p.islem ?? 'hepsi'} sec={(k) => sec({ islem: k === 'hepsi' ? undefined : k })}
-            secenekler={[['hepsi', 'Hepsi'], ...(Object.entries(ISLEM) as [Islem, string][])]} />
+          {(islemler.length > 1 || p.islem) && <Secim acik="İşlem" deger={p.islem ?? 'hepsi'} sec={(k) => sec({ islem: k === 'hepsi' ? undefined : k })}
+            secenekler={[['hepsi', 'Hepsi'], ...islemler]} />}
           {ayrinti && <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 14, justifyContent: 'space-between' }}>
-            <Secim acik="Tür" deger={p.tur ?? 'hepsi'} sec={(k) => sec({ tur: k === 'hepsi' ? undefined : k })}
-              secenekler={[['hepsi', 'Her tür'], ...(Object.entries(TUR) as [Tur, string][])]} />
+            {(turler.length > 1 || p.tur) && <Secim acik="Tür" deger={p.tur ?? 'hepsi'} sec={(k) => sec({ tur: k === 'hepsi' ? undefined : k })}
+              secenekler={[['hepsi', 'Her tür'], ...turler]} />}
             <Secim acik="Sıralama" deger={sira} sec={setSira} secenekler={[['yeni', 'En yeni'], ['ucuz', 'Önce ucuz'], ['pahali', 'Önce pahalı']]} />
           </View>}
-          {!genis && <Dugme tip="cizgi" ikon={acik ? 'chevron-up' : 'options-outline'} onPress={() => setAcik(!acik)}>{acik ? 'Daha az seçenek' : `Tür, fiyat ve sıralama${p.tur || sinir || sira !== 'yeni' ? ' (seçili)' : ''}`}</Dugme>}
+          {!genis && <Dugme tip="cizgi" ikon={acik ? 'chevron-up' : 'options-outline'} onPress={() => setAcik(!acik)}>{acik ? 'Daha az seçenek' : `Fiyat ve sıralama${p.tur || sinir || sira !== 'yeni' ? ' (seçili)' : ''}`}</Dugme>}
         </Ic>
       </View>
       <Ic style={{ paddingVertical: 28, gap: 22, minHeight: 320 }}>
