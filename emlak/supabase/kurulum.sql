@@ -24,6 +24,8 @@ create table public.ilanlar (
   net integer check (net > 0),
   oda text, kat text,
   bina_yasi integer check (bina_yasi >= 0),
+  ek jsonb not null default '[]',
+  ilan_no text unique,
   aciklama text not null default '',
   fotolar text[] not null default '{}',
   temsili boolean not null default false,

@@ -60,7 +60,7 @@ export default function IlanDetay() {
     <View style={s.kutu}>
       <T b="b2" seviye={0} renk={R.lacivert}>{fiyatYaz(i)}</T>
       {i.islem === 'devren' && i.fiyat ? <T b="kucuk" renk={R.soluk}>Devir bedeli</T> : null}
-      <T b="kucuk" renk={R.soluk}>{OFIS.danisman}, {OFIS.kisa}{'\n'}Yetki Belgesi No: {OFIS.yetkiBelgesi}</T>
+      <T b="kucuk" renk={R.soluk}>{OFIS.danisman}, {OFIS.kisa}{'\n'}Yetki Belgesi No: {OFIS.yetkiBelgesi}{i.ilanNo ? `\nİlan No: ${i.ilanNo}` : ''}</T>
       {genis && <>
         <Dugme ikon="call" onPress={ara}>{OFIS.telefon}</Dugme>
         <Dugme ikon="logo-whatsapp" tip="lacivert" onPress={() => whatsapp(soru)}>WhatsApp’tan sor</Dugme>

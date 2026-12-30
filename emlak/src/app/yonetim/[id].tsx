@@ -7,7 +7,7 @@ import { Pressable, View } from 'react-native';
 import { Baslik, Ic, Sayfa } from '@/components/sayfa';
 import { Alan, Dugme, Ikon, Onay, Secim, T, useGenis } from '@/components/ui';
 import { useDepo } from '@/lib/depo';
-import { ISLEM, TUR, rakam, sayi, slugYap, type Ilan, type Islem, type Tur } from '@/lib/ilanlar';
+import { ISLEM, TUR, ekOku, rakam, sayi, slugYap, type Ilan, type Islem, type Tur } from '@/lib/ilanlar';
 import { F, R } from '@/lib/marka';
 import { supabase } from '@/lib/supabase';
 
@@ -37,6 +37,7 @@ function Form({ ilk }: { ilk: Ilan }) {
   const [hata, setHata] = useState<{ baslik?: string; bolge?: string; dogrulama?: string; genel?: string }>({});
   const [mesgul, setMesgul] = useState('');
   const [silSor, setSilSor] = useState(false);
+  const [ek, setEk] = useState((ilk.ek ?? []).map((x) => x.join(': ')).join('\n'));
   const ver = (d: Partial<Ilan>) => setI((o) => ({ ...o, ...d }));
   const metin = (v: string) => v || null;
   const say = (v: string) => rakam(v) || null;
@@ -74,7 +75,7 @@ function Form({ ilk }: { ilk: Ilan }) {
     if (Object.keys(h).length) return;
     setMesgul('Kaydediliyor');
     try {
-      await kaydet({ ...i, baslik: i.baslik.trim(), bolge: i.bolge.trim(), slug: i.slug || `${slugYap(i.baslik)}-${Date.now().toString(36).slice(-4)}` });
+      await kaydet({ ...i, ek: ekOku(ek), baslik: i.baslik.trim(), bolge: i.bolge.trim(), slug: i.slug || `${slugYap(i.baslik)}-${Date.now().toString(36).slice(-4)}` });
       router.dismissTo('/yonetim');
     } catch (e) {
       setHata({ genel: supabase ? (e as Error).message : 'Bu cihazda yer kalmadı. Daha az ya da daha küçük fotoğraf ekleyin.' });
@@ -103,6 +104,7 @@ function Form({ ilk }: { ilk: Ilan }) {
           <Alan etiket="Bina yaşı" value={i.binaYasi === null ? '' : String(i.binaYasi)} onChangeText={(v) => ver({ binaYasi: v.trim() ? rakam(v) : null })} keyboardType="number-pad" maxLength={3} style={es} />
         </View>
       )}
+      <Alan etiket="Diğer bilgiler (her satıra bir tane)" value={ek} onChangeText={setEk} multiline placeholder={'Isıtma: Kombi\nBalkon: Var'} maxLength={1000} />
       <Alan etiket="Açıklama" value={i.aciklama} onChangeText={(aciklama) => ver({ aciklama })} multiline maxLength={3000} />
 
       <View style={{ gap: 10 }}>
@@ -126,6 +128,7 @@ function Form({ ilk }: { ilk: Ilan }) {
         <Onay secili={!!i.temsili} degistir={() => ver({ temsili: !i.temsili })}>Görseller temsili (mülkün kendi fotoğrafı değil)</Onay>
       </View>
 
+      <Alan etiket="İlan numarası" value={i.ilanNo ?? ''} onChangeText={(v) => ver({ ilanNo: metin(v.replace(/\D/g, '')) })} keyboardType="number-pad" maxLength={15} />
       <Alan etiket="EİDS doğrulamalı ilanın bağlantısı" value={i.dogrulama ?? ''} onChangeText={(v) => ver({ dogrulama: metin(v.trim()) })} hata={hata.dogrulama} placeholder="https://" autoCapitalize="none" keyboardType="url" maxLength={300} />
       <View>
         <Onay secili={i.yayinda} degistir={() => ver({ yayinda: !i.yayinda })}>Yayında</Onay>

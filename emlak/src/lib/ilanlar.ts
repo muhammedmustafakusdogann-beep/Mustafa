@@ -18,6 +18,10 @@ export type Ilan = {
   oda: string | null;
   kat: string | null;
   binaYasi: number | null;
+  /** Isıtma, balkon, asansör gibi ek bilgiler */
+  ek?: [string, string][];
+  /** İlan sitesindeki numara; aynı ilan iki kez aktarılmasın diye tutulur */
+  ilanNo?: string | null;
   aciklama: string;
   /** Uygulamayla gelen görsel ya da yüklenen fotoğrafın adresi */
   fotolar: (string | number | ImageSource)[];
@@ -91,6 +95,14 @@ export const sade = (s: string) =>
   s.toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g, (c) => 'cgiosuaiu'['çğıöşüâîû'.indexOf(c)]);
 export const slugYap = (s: string) => sade(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+/** "Isıtma: Kombi" biçimindeki satırları çevirir; iki noktası olmayan satırı atlar */
+export const ekOku = (s: string) =>
+  s.split('\n').flatMap((x): [string, string][] => {
+    const n = x.indexOf(':');
+    const a = x.slice(0, n).trim(), d = x.slice(n + 1).trim();
+    return n > 0 && a && d ? [[a, d]] : [];
+  });
+
 export function ozellikler(i: Ilan): [string, string][] {
   const o: [string, string | null][] = [
     ['Oda', i.oda],
@@ -99,5 +111,5 @@ export function ozellikler(i: Ilan): [string, string][] {
     ['Kat', i.kat],
     ['Bina yaşı', i.binaYasi === null ? null : String(i.binaYasi)],
   ];
-  return o.filter((x): x is [string, string] => !!x[1]);
+  return [...o.filter((x): x is [string, string] => !!x[1]), ...(i.ek ?? [])];
 }

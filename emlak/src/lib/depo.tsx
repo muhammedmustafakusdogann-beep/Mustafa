@@ -22,11 +22,13 @@ const satirdan = (s: Satir): Ilan => ({
   fiyat: s.fiyat === null ? null : Number(s.fiyat), ilce: String(s.ilce), bolge: String(s.bolge),
   brut: s.brut as number | null, net: s.net as number | null, oda: s.oda as string | null,
   kat: s.kat as string | null, binaYasi: s.bina_yasi as number | null,
+  ek: (s.ek as [string, string][] | null) ?? [], ilanNo: s.ilan_no as string | null,
   aciklama: String(s.aciklama), fotolar: (s.fotolar as string[]) ?? [], temsili: !!s.temsili,
   dogrulama: s.dogrulama as string | null, yayinda: !!s.yayinda, oneCikan: !!s.one_cikan,
 });
-const satira = ({ id, binaYasi, oneCikan, temsili, ...i }: Ilan) => ({
+const satira = ({ id, binaYasi, oneCikan, temsili, ilanNo, ek, ...i }: Ilan) => ({
   ...i, ...(id ? { id } : {}), bina_yasi: binaYasi, one_cikan: oneCikan, temsili: !!temsili,
+  ilan_no: ilanNo || null, ek: ek ?? [],
 });
 
 const ILAN_ANAHTARI = 'safir-deneme-ilanlar';
@@ -93,7 +95,7 @@ export function DepoSaglayici({ children }: { children: ReactNode }) {
       async kaydet(i) {
         if (supabase) {
           const { error } = await supabase.from('ilanlar').upsert(satira(i));
-          if (error) throw new Error(error.code === '23505' ? 'Bu başlıkla başka bir ilan var. Başlığı biraz değiştirin.' : 'Kaydedilemedi. Bağlantınızı kontrol edip yeniden deneyin.');
+          if (error) throw new Error(error.code === '23505' ? 'Bu ilan zaten kayıtlı. İlan numarasını ve başlığı kontrol edin.' : 'Kaydedilemedi. Bağlantınızı kontrol edip yeniden deneyin.');
           await yenile();
         } else if (i.id) await yaz(ilanlar.map((x) => (x.id === i.id ? i : x)));
         else await yaz([{ ...i, id: `d${Date.now()}` }, ...ilanlar]);

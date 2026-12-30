@@ -26,7 +26,7 @@ export default function Ilanlar() {
   const aranan = sade(p.q ?? '').split(/\s+/).filter(Boolean);
   const sinir = rakam(enCok);
   const liste = ilanlar.filter((i) => {
-    const metin = sade([i.baslik, i.ilce, i.bolge, i.oda, ISLEM[i.islem], TUR[i.tur]].join(' '));
+    const metin = sade([i.baslik, i.ilce, i.bolge, i.oda, i.ilanNo, ISLEM[i.islem], TUR[i.tur]].join(' '));
     return i.yayinda && (!p.islem || i.islem === p.islem) && (!p.tur || i.tur === p.tur) &&
       (!sinir || (i.fiyat !== null && i.fiyat <= sinir)) && aranan.every((k) => metin.includes(k));
   });

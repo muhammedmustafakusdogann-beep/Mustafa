@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "CB Safir",
-    "slug": "cb-safir",
+    "slug": "cb-safir-emirekici",
     "owner": "mkfitness",
     "version": "1.0.0",
     "orientation": "default",
@@ -21,7 +21,6 @@
       ["expo-splash-screen", { "backgroundColor": "#0a1f4d", "image": "./assets/images/splash.png", "imageWidth": 120 }],
       ["expo-image-picker", { "photosPermission": "İlan fotoğrafı eklemek için fotoğraflarına erişim gerekiyor.", "microphonePermission": false, "cameraPermission": false }]
     ],
-    "experiments": { "typedRoutes": true, "reactCompiler": true },
-    "extra": { "eas": { "projectId": "445537e6-c556-4db8-8c8d-3b8ecd18c891" } }
+    "experiments": { "typedRoutes": true, "reactCompiler": true }
   }
 }
