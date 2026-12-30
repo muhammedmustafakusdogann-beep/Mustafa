@@ -21,6 +21,7 @@
       ["expo-splash-screen", { "backgroundColor": "#0a1f4d", "image": "./assets/images/splash.png", "imageWidth": 120 }],
       ["expo-image-picker", { "photosPermission": "İlan fotoğrafı eklemek için fotoğraflarına erişim gerekiyor.", "microphonePermission": false, "cameraPermission": false }]
     ],
-    "experiments": { "typedRoutes": true, "reactCompiler": true }
+    "experiments": { "typedRoutes": true, "reactCompiler": true },
+    "extra": { "eas": { "projectId": "c2acbf30-a959-4126-a4be-65188b95fdfb" } }
   }
 }
