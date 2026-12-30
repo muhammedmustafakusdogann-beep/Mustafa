@@ -1,0 +1,19 @@
+{
+  "name": "Coldwell Banker Safir Gayrimenkul",
+  "short_name": "CB Safir",
+  "description": "Malatya'da satılık ve kiralık ilanlar, kredi hesaplama ve ücretsiz değerleme.",
+  "lang": "tr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a1f4d",
+  "theme_color": "#0a1f4d",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "İlanlar", "url": "/ilanlar" },
+    { "name": "Favorilerim", "url": "/favoriler" }
+  ]
+}
