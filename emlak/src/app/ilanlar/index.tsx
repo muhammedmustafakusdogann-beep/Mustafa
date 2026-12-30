@@ -56,7 +56,7 @@ export default function Ilanlar() {
               secenekler={[['hepsi', 'Her tür'], ...turler]} />}
             <Secim acik="Sıralama" deger={sira} sec={setSira} secenekler={[['yeni', 'En yeni'], ['ucuz', 'Önce ucuz'], ['pahali', 'Önce pahalı']]} />
           </View>}
-          {!genis && <Dugme tip="cizgi" ikon={acik ? 'chevron-up' : 'options-outline'} onPress={() => setAcik(!acik)}>{acik ? 'Daha az seçenek' : `Fiyat ve sıralama${p.tur || sinir || sira !== 'yeni' ? ' (seçili)' : ''}`}</Dugme>}
+          {!genis && <Dugme tip="cizgi" ikon={acik ? 'chevron-up' : 'options-outline'} onPress={() => setAcik(!acik)}>{acik ? 'Daha az seçenek' : `Tür, fiyat ve sıralama${p.tur || sinir || sira !== 'yeni' ? ' (seçili)' : ''}`}</Dugme>}
         </Ic>
       </View>
       <Ic style={{ paddingVertical: 28, gap: 22, minHeight: 320 }}>
