@@ -10,7 +10,7 @@ import { ISLEM, TUR, rakam, sade, sayi, varOlanIslemler, type Islem, type Tur } 
 import { R, whatsapp } from '@/lib/marka';
 import { ustveri } from '@/lib/ustveri';
 
-export const generateMetadata = async () => ustveri('İlanlar', 'Malatya’da satılık, kiralık ve kat karşılığı güncel ilanlar.');
+export const generateMetadata = async () => ustveri('İlanlar', 'Malatya’da satılık, kiralık ve devren güncel ilanlar.');
 
 type Sira = 'yeni' | 'ucuz' | 'pahali';
 

@@ -23,12 +23,12 @@ export function IlanKart({ i }: { i: Ilan }) {
     <View style={s.kart}>
       <Link href={`/ilanlar/${i.slug}`} asChild>
         <Pressable role="link" aria-label={`${i.baslik}, ${fiyatYaz(i)}`} style={{ flex: 1 }}>
-          <Image source={i.fotolar[0]} style={{ width: '100%', aspectRatio: 1.45, backgroundColor: R.cizgi }} contentFit="cover" transition={150} />
+          <Image source={i.fotolar[0]} loading="lazy" style={{ width: '100%', aspectRatio: 1.45, backgroundColor: R.cizgi }} contentFit="cover" transition={150} />
           <View style={s.etiket}><T b="kucuk" renk={R.gece} style={{ fontFamily: F.k }}>{ISLEM[i.islem]}</T></View>
           <View style={{ padding: 16, gap: 4, flex: 1 }}>
             <T b="b3" renk={R.lacivert}>{fiyatYaz(i)}</T>
             <T b="kalin" style={{ fontFamily: F.o }}>{i.baslik}</T>
-            <T b="kucuk" renk={R.soluk}>{[`${i.bolge}, ${i.ilce}`, ...ozellikler(i).slice(0, 2).map(([a, d]) => (a === 'Oda' || a === 'Alan' ? d : `${d} ${a.toLocaleLowerCase('tr')}`))].join(' · ')}</T>
+            <T b="kucuk" renk={R.soluk}>{[`${i.bolge}, ${i.ilce}`, ...ozellikler(i).slice(0, 2).map(([a, d]) => (['Oda', 'Alan', 'İmar', 'Durum', 'Tür'].includes(a) ? d : `${d} ${a.toLocaleLowerCase('tr')}`))].join(' · ')}</T>
           </View>
         </Pressable>
       </Link>

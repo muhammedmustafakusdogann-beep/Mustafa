@@ -26,12 +26,12 @@ const satirdan = (s: Satir): Ilan => ({
   aciklama: String(s.aciklama), fotolar: (s.fotolar as string[]) ?? [], temsili: !!s.temsili,
   dogrulama: s.dogrulama as string | null, yayinda: !!s.yayinda, oneCikan: !!s.one_cikan,
 });
-const satira = ({ id, binaYasi, oneCikan, temsili, ilanNo, ek, ...i }: Ilan) => ({
+const satira = ({ id, binaYasi, oneCikan, temsili, ilanNo, ek, kaynak: _kaynak, ...i }: Ilan) => ({
   ...i, ...(id ? { id } : {}), bina_yasi: binaYasi, one_cikan: oneCikan, temsili: !!temsili,
   ilan_no: ilanNo || null, ek: ek ?? [],
 });
 
-const ILAN_ANAHTARI = 'safir-deneme-ilanlar-2';
+const ILAN_ANAHTARI = 'safir-deneme-ilanlar-3';
 const FAV_ANAHTARI = 'safir-favoriler';
 
 type Depo = {

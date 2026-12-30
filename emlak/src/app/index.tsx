@@ -13,7 +13,7 @@ import { OFIS, R, ara, whatsapp } from '@/lib/marka';
 import { ustveri } from '@/lib/ustveri';
 
 export const generateMetadata = async () =>
-  ustveri('', 'Malatya Yeşilyurt ve Battalgazi’de satılık daire ve villa ilanları. Evinizin değerini öğrenin, kredinizi hesaplayın.');
+  ustveri('', 'Malatya Yeşilyurt ve Battalgazi’de satılık ve kiralık daire, villa, dükkân ve arsa ilanları. Evinizin değerini öğrenin, kredinizi hesaplayın.');
 
 export default function AnaSayfa() {
   const genis = useGenis();
@@ -26,13 +26,13 @@ export default function AnaSayfa() {
 
   return (
     <Sayfa>
-      <View style={{ backgroundColor: R.lacivert, minHeight: genis ? 590 : 690, overflow: 'hidden' }}>
+      <View style={{ backgroundColor: R.lacivert, minHeight: genis ? 610 : 740, overflow: 'hidden' }}>
         <Image source={require('@/assets/images/malatya.svg')} style={StyleSheet.absoluteFill} contentFit="cover" contentPosition="bottom right" />
         <LinearGradient colors={['rgba(10,31,77,.92)', 'rgba(10,31,77,.5)', 'rgba(10,31,77,0)']} locations={[0, 0.5, 0.8]} style={StyleSheet.absoluteFill} />
         <Ic style={{ paddingTop: genis ? 64 : 34, gap: genis ? 32 : 24 }}>
           <View style={{ gap: 14, maxWidth: 640 }}>
             <T b={genis ? 'dev' : 'b1'} renk="#fff">Malatya’da doğru yatırım, güvenli gelecek</T>
-            <T renk="#e3e9f6" style={{ maxWidth: 500 }}>Yeşilyurt ve Battalgazi’de satılık daireler ve villalar. Aradığınızı {OFIS.danisman} ile yerinde görün.</T>
+            <T renk="#e3e9f6" style={{ maxWidth: 500 }}>Yeşilyurt ve Battalgazi’de satılık ve kiralık daireler, villalar, dükkânlar ve arsalar. Aradığınızı {OFIS.danisman} ile yerinde görün.</T>
           </View>
           <View style={[s.arama, genis && { maxWidth: 720 }]}>
             {islemler.length > 1 && <Secim acik="İşlem" deger={islem} sec={setIslem} secenekler={islemler} />}

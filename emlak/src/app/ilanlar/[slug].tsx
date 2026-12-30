@@ -100,7 +100,7 @@ export default function IlanDetay() {
             )}
             <T style={{ maxWidth: 680 }}>{i.aciklama}</T>
             {i.dogrulama ? <Dugme tip="cizgi" ikon="shield-checkmark-outline" onPress={() => Linking.openURL(i.dogrulama!)} style={{ alignSelf: 'flex-start' }}>Doğrulanmış ilanı aç</Dugme>
-              : <Dugme tip="cizgi" ikon="open-outline" onPress={() => Linking.openURL(OFIS.magaza)} style={{ alignSelf: 'flex-start' }}>sahibinden mağazamızda gör</Dugme>}
+              : <Dugme tip="cizgi" ikon="open-outline" onPress={() => Linking.openURL(i.kaynak ?? OFIS.magaza)} style={{ alignSelf: 'flex-start' }}>{i.kaynak ? 'İlanı sahibinden’de aç' : 'sahibinden mağazamızda gör'}</Dugme>}
           </View>
         </View>
         <View style={{ flex: genis ? 1 : undefined, gap: 28, paddingHorizontal: genis ? 0 : 20 }}>
@@ -136,7 +136,7 @@ function Galeri({ i, genis }: { i: Ilan; genis: boolean }) {
         <ScrollView ref={kaydirici} horizontal pagingEnabled showsHorizontalScrollIndicator={false} scrollEventThrottle={64}
           onScroll={(e) => en && setN(Math.round(e.nativeEvent.contentOffset.x / en))}>
           {en > 0 && i.fotolar.map((f, x) => (
-            <Image key={x} source={f} alt={`${i.baslik}, fotoğraf ${x + 1}`} style={{ width: en, height: '100%' }} contentFit="cover" />
+            <Image key={x} source={f} loading={x ? 'lazy' : 'eager'} alt={`${i.baslik}, fotoğraf ${x + 1}`} style={{ width: en, height: '100%' }} contentFit="cover" />
           ))}
         </ScrollView>
         {cok && <>
